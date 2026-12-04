@@ -25,4 +25,4 @@
 Ready to start tracking your Ronin network assets? Head over to the releases page to download the latest version of the utility:
 
 [📦 Access Releases](../../releases)
-                             
+                              
